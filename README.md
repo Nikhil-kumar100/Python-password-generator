@@ -19,7 +19,7 @@
 ## 🛠️ Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Nikhil-kumar100/password-generator.git
+   git clone https://github.com/Nikhil-kumar100/Python-password-generator.git
 
 ---
 
